@@ -18,6 +18,6 @@ jobs:
     permissions:
       contents: read
       issues: read
-    uses: libre-ai/project-governance/.github/workflows/reusable-work-package-link.yml@fb4a20fa7b0cd0eef76b59c55e22d6e73817bcd7
+    uses: libre-ai/project-governance/.github/workflows/reusable-work-package-link.yml@9e4057134888ab08408b68e9f4efa887c6589ce9
     with:
-      tooling_ref: fb4a20fa7b0cd0eef76b59c55e22d6e73817bcd7
+      tooling_ref: 9e4057134888ab08408b68e9f4efa887c6589ce9
